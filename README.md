@@ -141,27 +141,6 @@ Modern website redesign focused on usability, visual identity and digital experi
 
 </div>
 
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-[![GitHub Trophies](https://gitshine.com/trophy?username=cabii111&theme=darkhub&no-frame=true&no-bg=true&column=6)](https://github.com/cabii111)
-
-</div>
-
-
----
-
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=cabii111&bg_color=0D0D0D&color=FFFFFF&line=FF3333&point=FF6666&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution Graph"/>
-
-</div>
 
 
 ---
@@ -170,6 +149,8 @@ Modern website redesign focused on usability, visual identity and digital experi
 
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-181818?style=for-the-badge&logo=vercel&logoColor=FF3333)](https://cabrio-portfolio-jctt.vercel.app/)
+
 [![Instagram](https://img.shields.io/badge/Instagram-181818?style=for-the-badge&logo=instagram&logoColor=FF3333)](https://instagram.com/cabii_111)
 
 [![X](https://img.shields.io/badge/X-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Cabii_111)
@@ -177,6 +158,7 @@ Modern website redesign focused on usability, visual identity and digital experi
 [![Email](https://img.shields.io/badge/Email-181818?style=for-the-badge&logo=gmail&logoColor=FF3333)](mailto:capriocaprio00@gmail.com)
 
 [![GitHub](https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cabii111)
+
 
 </div>
 
