@@ -1,8 +1,4 @@
 
-<div align="center">
-
-<img src="./assets/cabrio-banner.png" width="100%" alt="CABRIO Banner"/>
-
 # CABRIO | Designer & Developer
 
 **Python Full Stack Developer • AI-Powered Developer**
