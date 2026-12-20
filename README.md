@@ -150,19 +150,22 @@ Modern website redesign focused on usability, visual identity and digital experi
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=cabii111&theme=onedark&no-frame=true&no-bg=true&column=6" alt="GitHub Trophies"/>
+[![GitHub Trophies](https://gitshine.com/trophy?username=cabii111&theme=darkhub&no-frame=true&no-bg=true&column=6)](https://github.com/cabii111)
 
 </div>
 
+
 ---
+
 
 ## 📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=cabii111&bg_color=0D0D0D&color=FFFFFF&line=FF3333&point=FF6666&area=true&area_color=661111&hide_border=false&custom_title=Contribution%20Activity" width="100%" alt="Contribution Graph"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=cabii111&bg_color=0D0D0D&color=FFFFFF&line=FF3333&point=FF6666&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution Graph"/>
 
 </div>
+
 
 ---
 
