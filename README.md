@@ -16,39 +16,32 @@
 
 ## 👨‍💻 About Me
 
-```yaml
-name: Cabrio R
-username: cabii111
-location: India
+- **Name:** Cabrio R
+- **Username:** cabii111
+- **Location:** India
+- **Motto:** Design | Develop | Innovate
 
-roles:
-  - Python Full Stack Developer
-  - AI-Powered Developer
-  - UI/UX Designer
-  - Product Designer
-  - Graphics Designer
-  - Video Editor
-
-currently_learning:
-  - DevOps Engineering
-
-interests:
-  - Creative Digital Experiences
-  - Web Development
-  - 3D Design
-
-motto: Design | Develop | Innovate
-```
+### **Roles**
 
 - 💻 Python Full Stack Developer.
 - 🤖 Experienced in AI-powered development.
 - 🎨 UI/UX and Product Designer.
+- 🚀 Turning creative ideas into real-world products.
 - 🎬 Video Editor and Visual Storyteller.
 - 🖌️ Graphics Designer.
-- ⚙️ Currently learning DevOps Engineering.
-- 🚀 Turning creative ideas into real-world products.
+
+### **Currently Learning**
+
+- ⚙️ DevOps Engineering.
+
+### **Interests**
+
+- ✨ Creative Digital Experiences
+- 🌐 Web Development
+- 🧊 3D Design
 
 ---
+
 
 ## 🛠️ Tech Stack
 
